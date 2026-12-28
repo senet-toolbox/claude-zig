@@ -113,7 +113,7 @@ pub const Provider = struct {
         });
 
         if (resp.status != .ok) {
-            std.debug.print("Claude API error ({d}): {s}\n", .{ @intFromEnum(resp.status), body.written() });
+            std.debug.print("Claude API error ({d}): {s}\n", .{ @backingInt(resp.status), body.written() });
             return error.WrongStatusResponse;
         }
 

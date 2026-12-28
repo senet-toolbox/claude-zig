@@ -138,7 +138,7 @@ pub const Provider = struct {
 
         if (resp.status != .ok) {
             std.debug.print("API error ({d}): {s}\n", .{
-                @intFromEnum(resp.status),
+                @backingInt(resp.status),
                 body.written(),
             });
             return error.WrongStatusResponse;

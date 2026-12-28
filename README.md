@@ -7,7 +7,7 @@ HTTP server and has no business carrying an LLM client.
 
 ## Requirements
 
-Zig 0.16.0. No dependencies beyond `std`.
+Zig 0.17.0. No dependencies beyond `std`.
 
 ## Usage
 
